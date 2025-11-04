@@ -1,0 +1,44 @@
+@import "variables";
+
+/* Reset suave */
+*{box-sizing:border-box}
+img{display:block;max-width:100%;height:auto}
+ul{margin:0;padding:0;list-style:none}
+a{text-decoration:none}
+
+/* Base */
+body{
+  margin:0;
+  font-family:$secondaryFont;
+  color:$ink;
+  background:$bg-page;
+}
+h1,h2,h3{font-family:$mainFont;color:$title;margin:0 0 .5rem}
+p{margin:0 0 1rem;}
+
+/* Escala tipográfica */
+h1{font-size:clamp(1.8rem,3.5vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+
+/* Contenedor */
+.container{max-width:1100px}
+
+/* Accesibilidad */
+:focus-visible{outline:3px solid $brand;outline-offset:2px}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: $gold;
+  color: #121212;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover { background-color: #C8A6F5; }
+}

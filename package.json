@@ -1,0 +1,11 @@
+{
+  "name": "velitas-luna",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass assets/styles/scss/main.scss assets/styles/css/main.css --watch"
+  },
+  "author": "",
+  "license": "ISC"
+}

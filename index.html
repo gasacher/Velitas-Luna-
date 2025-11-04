@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Velitas Luna</title>
+  <meta name="description" content="Velitas Luna: velas artesanales con intención. Catálogo, rituales y novedades." />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/styles/css/main.css">
+
+  <!-- Favicon-->
+  <link rel="icon" type="image/png" href="img/isologotipo1_velitas.png" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-dark nav-velitas">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/isologotipo1_velitas.svg" alt="Velitas Luna" width="120" height="auto">
+      </a>
+  
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+        aria-controls="navMain" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Pages/Nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Pages/FAQ.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Pages/Contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Pages/Comprar.html">Comprar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img class="banner-img" src="./img/img1_header.jpeg" alt="Vela blancaynegra" />
+    <h1 class="banner-text">Magia para empoderarte</h1>
+  </section>
+
+
+  <main>
+
+    <!-- Newsletter -->
+    <div class="container">
+      <section class="newsletter seccion-centro">
+        <h2>Suscribite a mi Newsletter</h2>
+        <p>Encendé la magia primero</p>
+        <p>Recibí antes que nadie las novedades sobre restocks...</p>
+        <form class="form-newsletter">
+          <input type="email" placeholder="Correo electrónico" required />
+          <button type="submit" class="btn-suscribirme">Suscribirme</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- Catálogo -->
+    <div class="container">
+      <section class="catalogo">
+        <h2>Nuestro Catálogo</h2>
+        <p>
+          Explorá nuestras velas artesanales con intención. Cada una es una herramienta energética para acompañarte en tus rituales diarios.
+        </p>
+
+        <div class="row g-4 productos">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="producto h-100">
+              <img class="img-fluid" src="./img/amor.jpeg" alt="Vela Luna llena" />
+              <h3>Vela Luna Llena</h3>
+              <p class="descripcion">Con aroma a jazmín y lavanda, ideal para rituales de cierre.</p>
+              <p class="precio">$3.200</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="producto h-100">
+              <img class="img-fluid" src="./img/ritual_diasoscuros.jpeg" alt="Vela Intención Amor" />
+              <h3>Vela Intención Amor</h3>
+              <p class="descripcion">Con pétalos de rosa y cuarzo rosa, para abrir el corazón.</p>
+              <p class="precio">$3.800</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="producto h-100">
+              <img class="img-fluid" src="./img/velanaranja_ig.jpeg" alt="Vela Protección" />
+              <h3>Vela Protección</h3>
+              <p class="descripcion">Con romero y turmalina negra. Limpia espacios energéticos.</p>
+              <p class="precio">$3.600</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-catalogo mt-4">
+          <a href="#catalogo" class="btn-ver-mas btn-catalogo-comprar">Ver catálogo completo</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Rituales -->
+    <div class="container">
+      <section class="seccion-rituales">
+        <h2>Rituales</h2>
+        <p>Dedicá unos minutos a encender tu intención. Este es tu espacio, tu pausa, tu magia.</p>
+        <div class="row g-3 justify-content-center galeria-rituales">
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/ritual_diasoscuros.jpeg" alt="Ritual días oscuros"></div>
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/espadas.jpeg" alt="Espadas"></div>
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/altar_velanegra.jpg" alt="Altar"></div>
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/vela_ritual.jpeg" alt="Vela ritual"></div>
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/transmutacion.jpeg" alt="Transmutación"></div>
+          <div class="col-6 col-sm-4 col-md-3"><img class="img-fluid rounded-3" src="./img/velavioleta_libro.jpg" alt="Vela violeta"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Las más elegidas -->
+<div class="container mt-4">
+  <section class="seccion-elegidas">
+    <h2>Las más elegidas</h2>
+    <p>Nuestras velas más queridas para acompañarte en cada intención</p>
+
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="elegida h-100">
+          <img class="img-fluid" src="./img/magia_lunar.jpeg" alt="Magia lunar">
+          <h3>Magia lunar</h3>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="elegida h-100">
+          <img class="img-fluid" src="./img/amor.jpeg" alt="Amor">
+          <h3>Amor</h3>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="elegida h-100">
+          <img class="img-fluid" src="./img/transmutacion.jpeg" alt="Abundancia">
+          <h3>Abundancia</h3>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="elegida h-100">
+          <img class="img-fluid" src="./img/magia_lunar.jpeg" alt="Protección">
+          <h3>Protección</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+        
+    <!-- Instagram -->
+<div class="container mt-4">
+  <section class="seccion-instagram">
+    <h2>¡Seguime en Instagram! :)</h2>
+    <div class="row g-3 galeria-instagram justify-content-center">
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/velanaranja_ig.jpeg" alt="Vela Naranja IG"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/velarosa_ig.jpeg" alt="Vela Rosa IG"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/samhain_ig.jpeg" alt="Samhain"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/feria_ig.jpeg" alt="Feria IG"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/nosotros.jpeg" alt="Nosotros"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/altar_velanegra.jpg" alt="Altar"></div>
+      <div class="col-6 col-md-4 col-lg-3"><img class="img-fluid rounded-3" src="./img/velanaranja_libro.jpg" alt="Vela Naranja libro"></div>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer mt-5">
+    <div class="container py-4">
+      <div class="row align-items-center gy-3">
+        <div class="col-12 col-md-6 d-flex align-items-center gap-3">
+          <img src="./img/isologotipo1_velitas.svg" alt="Velitas Luna" class="footer-logo">
+          <div class="social-icons d-flex gap-2">
+            <a href="#" aria-label="Facebook"><img src="./img/facebook.svg" alt="Facebook"></a>
+            <a href="https://www.instagram.com/velitas.luna/" aria-label="Instagram"><img src="./img/instagram.svg" alt="Instagram"></a>
+            <a href="#" aria-label="TikTok"><img src="./img/tiktok.svg" alt="TikTok"></a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <ul class="footer-links d-flex flex-wrap justify-content-md-end gap-3 m-0 list-unstyled">
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Política de reembolso</a></li>
+            <li><a href="#">Política de envío</a></li>
+            <li><a href="#">Aviso legal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center small mt-3">© 2025 Velitas Luna</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

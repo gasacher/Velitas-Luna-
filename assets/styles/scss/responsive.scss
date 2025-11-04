@@ -1,0 +1,15 @@
+
+  @media (max-width: 768px) {
+    .header-bar {
+      flex-wrap: wrap;
+      gap: .75rem;
+      padding: 10px 20px;
+  
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 14px;
+      }
+    }
+  }
